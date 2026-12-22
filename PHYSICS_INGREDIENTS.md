@@ -7,6 +7,8 @@ existing results at their actual scopes. Native states, cuts, composition,
 observers and memory precede geometric, probabilistic and physical adapters.
 The historical R1–R46 register and its frozen evidence remain unchanged.
 
+**Relativity and clock-free quantum geometry:** start with the [README's special relativity, general relativity, Wheeler–DeWitt and native relational time sections](README.md). The H57/H58/H180 derivations are in Publications; R39–R42 are local. Keep admitted mathematical recoveries, exact homogeneous solutions, existing software controls, full local quantum constraint closure and physical clock calibration distinct.
+
 Latest mathematical support: **[GE4 — minimal observer-memory recovery](https://github.com/Parveen117/Publications/blob/6add222c960d539fa7f6a80a9974b0253310cf88/papers/generalized-euler-evolution/GE4_MINIMAL_OBSERVER_MEMORY.md)**.
 Native response moments now determine the smallest observable linear
 realization: a flat moment Gram matrix of rank r needs r-1 memory

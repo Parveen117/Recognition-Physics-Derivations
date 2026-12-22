@@ -11,6 +11,8 @@ Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay]
 
 Read this repository's README and claim/evidence files first; its own scope controls local conclusions.
 
+**Relativity and clock-free quantum geometry:** start with the [README's special relativity, general relativity, Wheeler–DeWitt and native relational time sections](README.md). The H57/H58/H180 derivations are in Publications; R39–R42 are local. Keep admitted mathematical recoveries, exact homogeneous solutions, existing software controls, full local quantum constraint closure and physical clock calibration distinct.
+
 ## Cross-repository reading and response rule
 
 This repository is one part of the Parveen117 Recognition Kernel research
