@@ -1,6 +1,6 @@
 # Canonical repository governance
 
-The canonical repository is https://github.com/Parveen117/extra-ideas.
+The canonical repository is https://github.com/Parveen117/Recognition-Physics-Derivations (formerly `extra-ideas`; same repository and history).
 The repository owner, **@Parveen117**, controls acceptance of changes and publication of releases.
 
 ## Changes and review

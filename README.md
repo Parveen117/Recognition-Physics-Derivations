@@ -1,7 +1,28 @@
-# Extra Ideas
+# Recognition Physics Derivations
 
 <!-- latest-research-navigation:start -->
 **Start here — [Relational Science: science you can execute and challenge](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RELATIONAL_SCIENCE.md).** The programme connects mathematical statements, executable verification, model discrimination and physical observations through retained relations. Evidence travels with the claim: declared assumptions, a runnable verifier, a replayable record and a condition that can reject it. [Try the IEL demonstration](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/main/relational_science_demo.py): two different histories produce the same final state, but their transition commitments differ and an unrehashed edit fails verification. Read the [applications and comparative results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) to understand how this architecture is tested across mathematics, AI, language, quantum simulation, thermodynamics and real-data analysis. Each evidence class has its own scope; a replay is not automatic validation of a physical law.
+
+**Classical and quantum physics derivations from the Recognition Kernel Framework.** Formerly `extra-ideas`, this repository preserves the existing R1–R46 research, commit history and certificates. Its purpose is to derive native dynamics and identify exact classical/quantum specializations under stated assumptions.
+
+### General relativity and Einstein–Maxwell recovery
+
+The shared Publications derivation [MG-4/MG-7: native metric dynamics](https://github.com/Parveen117/Publications/blob/f0f1c1650e914b7eaf3bf64ddb7df9f543c92a56/papers/ugd-kahler-propagation/NATIVE_METRIC_DYNAMICS.md) obtains the vacuum Einstein equation `G_{μν} + Λq_{μν} = 0` and the source-free Einstein–Maxwell equation `G_{μν} + Λq_{μν} = κT_EM,μν` on the admitted four-dimensional action, invertible coframe and torsion-free branch. The [recorded certificate](https://github.com/Parveen117/Publications/blob/f0f1c1650e914b7eaf3bf64ddb7df9f543c92a56/papers/ugd-kahler-propagation/CERTIFICATE.json) includes 432 independent coframe variations and 48 independent metric-action variations. See also the local [native gauge–gravity bridge](02-relational-response/NATIVE_GAUGE_GRAVITY_BRIDGE.md). The continuum action, Maxwell kinetic law and couplings are supplied; unique native selection of GR and empirical validation are separate obligations.
+
+### Key physics results
+
+| Research route | Established mathematical result in its stated model | Recorded evidence |
+| --- | --- | --- |
+| [Observer-dependent curvature (R8)](02-relational-response/CURVATURE_OBSERVATION_R8.md) | Projection enters the curvature equation via complementary-channel terms. | [Verification](04-operator-evolution/R8_VERIFICATION.json) |
+| [Native curvature and classical descent (R10)](02-relational-response/NATIVE_CURVATURE_DESCENT_R10.md) | Native sourced Bianchi identity; classical Riemann curvature under complete tangent/connection-jet intertwining and admitted Levi-Civita metric. | [Verification](04-operator-evolution/R10_VERIFICATION.json) |
+| [Spectral blindness (R11)](02-relational-response/SPECTRAL_CURVATURE_OBSERVER_R11.md) and [observer metric (R12)](02-relational-response/OBSERVER_METRIC_FOUNDATION_R12.md) | Invisible native curvature and explicit repair channels; geometry from a declared calibrated observer experiment. | [R11](04-operator-evolution/R11_VERIFICATION.json) · [R12](04-operator-evolution/R12_VERIFICATION.json) |
+| [Paired field dynamics (R29)](02-relational-response/NATIVE_PAIRED_FIELD_DYNAMICS_R29.md) | Reversible native induction, constitutive closure, positive conserved quantity and current. Electromagnetic identification remains a separate gate. | [Verification](04-operator-evolution/R29_VERIFICATION.json) |
+| [Universal signal cone (R38)](02-relational-response/NATIVE_UNIVERSAL_SIGNAL_CONE_R38.md) | Sharp localized signal cone with dimensionless speed `1/sqrt(2)` in the stated source/detector convention; not a physical determination of light speed. | [Verification](04-operator-evolution/R38_VERIFICATION.json) |
+| [Phase generator (R42)](02-relational-response/NATIVE_PHASE_GENERATOR_R42.md) | Native Schrödinger-form evolution and observer metric given by generator variance; physical clock and energy calibration remain open. | [Verification](04-operator-evolution/R42_VERIFICATION.json) |
+| [Return-port circuit (R46)](02-relational-response/NATIVE_RETURN_PORT_R46.md) | Exact passive resistor-ladder realization with 80 independent node solves; prediction is not a measured device result. | [Verification](04-operator-evolution/R46_VERIFICATION.json) |
+
+[The observer enters the equation — mathematical sources and certificates](https://github.com/Parveen117/Publications/blob/main/OBSERVER_IN_THE_EQUATION.md) · [Full physics ingredients map](PHYSICS_INGREDIENTS.md).
+
 
 **20 December 2026 — [latest verified and falsifiable research results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) (start here):**
 
@@ -59,7 +80,7 @@ Four research routes extracted from `4ways.tex`, organized for further developme
 
 Research owner: **Monty Dabas**. Initial organization and assessment: 30 September 2026.
 
-Public repository: [Parveen117/extra-ideas](https://github.com/Parveen117/extra-ideas).
+Public repository: [Parveen117/Recognition-Physics-Derivations](https://github.com/Parveen117/Recognition-Physics-Derivations).
 
 Latest mathematical support: **[GE4 — minimal observer-memory recovery](https://github.com/Parveen117/Publications/blob/6add222c960d539fa7f6a80a9974b0253310cf88/papers/generalized-euler-evolution/GE4_MINIMAL_OBSERVER_MEMORY.md)**.
 Native response moments now determine the smallest observable linear
@@ -181,7 +202,7 @@ isotropy/clock/action selection, general UGD, actual row closure, NCG
 quantum measure and 4D/Clay remain open.
 Seventeen new and 117 related tests pass on Python 3.12 only.
 
-[![Native certificates](https://github.com/Parveen117/extra-ideas/actions/workflows/certificates.yml/badge.svg?branch=main)](https://github.com/Parveen117/extra-ideas/actions/workflows/certificates.yml)
+[![Native certificates](https://github.com/Parveen117/Recognition-Physics-Derivations/actions/workflows/certificates.yml/badge.svg?branch=main)](https://github.com/Parveen117/Recognition-Physics-Derivations/actions/workflows/certificates.yml)
 
 **Certification rule for new derivations:** a classical law or mathematical structure may not be assumed as a proof premise; its required identity must be derived from the native source. Keep native definitions, proved consequences, comparison references and open physical selection separately labelled. A reference to an earlier conditional study does not certify its admitted inputs as derived. [R45's derivation ledger](04-operator-evolution/R45_DERIVATION_LEDGER.json) makes this rule executable for its declared proof graph.
 
@@ -200,7 +221,7 @@ Each folder contains a route guide and a verbatim LaTeX excerpt of its principal
 
 [R46](02-relational-response/NATIVE_RETURN_PORT_R46.md) constructs a positive finite-path readout for the unchanged RKF R2 return and gives its explicit ideal resistor-ladder interface. Scaling each series resistance as `1/z` and each shunt resistance as `z` realizes the common native paired-cell probe. The existing Publications third-probe prediction now has a component table, current readout, finite-length enclosure and tolerance budget.
 
-The 20-section constructed fixture predicts an ideal third current near **112.160635 microampere** at 0.1 V with a 1000-ohm reference. This is a computed design value, not a measurement. [Verification](04-operator-evolution/R46_VERIFICATION.json) records five written results, 11 exact groups, 80 independent node solves, 80 power balances, eight native replays and 16 rejected false alternatives. The [source audit](04-operator-evolution/r46-return-port/SOURCE_AUDIT.md) credits the earlier mathematics and distinguishes the physical interface from a primitive-only derivation. [R46 CI](https://github.com/Parveen117/extra-ideas/actions/workflows/r46-return-port.yml) verifies this application separately from the unchanged R16–R45 runtime campaign.
+The 20-section constructed fixture predicts an ideal third current near **112.160635 microampere** at 0.1 V with a 1000-ohm reference. This is a computed design value, not a measurement. [Verification](04-operator-evolution/R46_VERIFICATION.json) records five written results, 11 exact groups, 80 independent node solves, 80 power balances, eight native replays and 16 rejected false alternatives. The [source audit](04-operator-evolution/r46-return-port/SOURCE_AUDIT.md) credits the earlier mathematics and distinguishes the physical interface from a primitive-only derivation. [R46 CI](https://github.com/Parveen117/Recognition-Physics-Derivations/actions/workflows/r46-return-port.yml) verifies this application separately from the unchanged R16–R45 runtime campaign.
 
 ## R45: curvature-generated flow and recovery of phase direction
 
