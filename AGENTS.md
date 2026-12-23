@@ -11,6 +11,8 @@ Read [the applications](GLOBAL_APPLICATIONS.md) and inspect [the offline replay]
 
 Read this repository's README and claim/evidence files first; its own scope controls local conclusions.
 
+**Wheeler–DeWitt and time:** read [the source-linked contribution map](https://github.com/Parveen117/Publications/blob/main/WHEELER_DEWITT_RELATIONAL_TIME.md) for a programme-wide or quantum-gravity review. Distinguish H57's source-specific physical measure, H58's ordering obstruction, H180's marking-sensitive spectrum, H188's vacuum clock equivalence and fixed-flux failure, H237's helical physical space, and H202's precise local-closure diagnostic. Do not substitute a claim of unrestricted quantum gravity or literature-wide priority for these statements.
+
 **Relativity and clock-free quantum geometry:** start with the [README's special relativity, general relativity, Wheeler–DeWitt and native relational time sections](README.md). The H57/H58/H180 derivations are in Publications; R39–R42 are local. Keep admitted mathematical recoveries, exact homogeneous solutions, existing software controls, full local quantum constraint closure and physical clock calibration distinct.
 
 ## Cross-repository reading and response rule
